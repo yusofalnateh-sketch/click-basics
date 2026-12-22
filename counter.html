@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Counter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <h1 class="title">Counter</h1>
+    <p class="desc">Click + to add one. Click - to take one away. Reset goes back to 0.</p>
+
+    <div class="card">
+        <div id="count" class="num">0</div>
+        <div class="btns">
+        <button class="btn btn-outline" onclick="minus()"><i class="fa-solid fa-minus"></i></button>
+        <button class="btn btn-outline" onclick="resetCount()"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+        <button class="btn btn-solid" onclick="plus()"><i class="fa-solid fa-plus"></i></button>
+      </div>
+    </div>
+
+    <div class="note"><span class="dot"></span><span id="noteText">Start</span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

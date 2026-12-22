@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Like Button</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <h1 class="title">Like Button</h1>
+    <p class="desc">Click the heart to like. Click again to remove the like.</p>
+
+    <div class="card post">
+      <div class="thumb"></div>
+      <h2 class="post-title">My first JavaScript page</h2>
+      <div class="like-row">
+        <button id="likeBtn" class="btn btn-outline like-btn" onclick="toggleLike()">
+          <i id="heartIcon" class="fa-regular fa-heart"></i>
+          <span id="likeText">Like</span>
+        </button>
+        <span id="likeCount" class="like-count">0 likes</span>
+      </div>
+    </div>
+
+    <div class="note"><span class="dot"></span><span id="noteText">Start</span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

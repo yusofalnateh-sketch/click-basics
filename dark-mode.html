@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dark Mode Toggle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <h1 class="title">Dark Mode Toggle</h1>
+    <p class="desc">One button changes the page colors between light and dark.</p>
+
+    <div class="card">
+      <h2 id="modeTitle" class="mode-title">Light Mode</h2>
+      <p id="modeText" class="mode-text">The page is light now.</p>
+      <button class="btn btn-solid" onclick="toggleMode()">
+        <i id="modeIcon" class="fa-regular fa-moon"></i>
+        <span id="modeBtnText">Dark Mode</span>
+      </button>
+    </div>
+
+    <div class="note"><span class="dot"></span><span id="noteText">Start</span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
